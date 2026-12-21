@@ -3,7 +3,7 @@ module github.com/OpenSlides/openslides-icc-service
 go 1.27.0
 
 require (
-	github.com/OpenSlides/openslides-go v0.0.0-20261216174243-70a9b73bccd9
+	github.com/OpenSlides/openslides-go v0.0.0-20261217125245-ac1a058f15bb
 	github.com/alecthomas/kong v1.17.0
 	github.com/gomodule/redigo v1.9.3
 	github.com/ory/dockertest/v3 v3.12.0
